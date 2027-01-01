@@ -631,6 +631,12 @@
           "label": "#",
           "name": "${ITEM_NUMBER}",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "IPN",
+          "name": "IPN",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -689,7 +695,7 @@
         "uuid": "d1c89bc1-d464-4b6e-a594-a3d76d9257fd"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR21",
     "variants": []
   },
   "sheets": [
