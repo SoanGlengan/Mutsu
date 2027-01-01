@@ -4084,6 +4084,12 @@
 		(uuid "32137234-9a5e-46bc-aa69-95222b1168f4")
 	)
 	(junction
+		(at 187.96 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "32398f4c-35f0-48d7-9194-0d556063ce86")
+	)
+	(junction
 		(at 238.76 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4222,12 +4228,6 @@
 		(uuid "5c83625f-cc9b-4324-b68a-ebec5056cad1")
 	)
 	(junction
-		(at 187.96 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5cca08c1-b64c-439a-942b-49ca09e8495a")
-	)
-	(junction
 		(at 116.84 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4276,12 +4276,6 @@
 		(uuid "64154ab1-2642-4104-82d4-d9ca34026be3")
 	)
 	(junction
-		(at 194.31 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "66167d77-3774-4e63-b2d5-7b3dadc5ef60")
-	)
-	(junction
 		(at 198.12 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4310,12 +4304,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6e644428-7b7e-4e69-9874-4b7362068713")
-	)
-	(junction
-		(at 205.74 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6f37c7b7-c83f-470f-82ff-a9bbc7de04e4")
 	)
 	(junction
 		(at 223.52 63.5)
@@ -4474,12 +4462,6 @@
 		(uuid "a426edda-504c-4f01-afc1-a23cb734528b")
 	)
 	(junction
-		(at 182.88 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a71234f0-d0d6-48d5-b6f0-be62799079ad")
-	)
-	(junction
 		(at 182.88 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4582,12 +4564,6 @@
 		(uuid "cb4b3e0b-e7b1-4e15-8547-c2418c21836d")
 	)
 	(junction
-		(at 205.74 133.35)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d0d674a9-c0bd-43e2-bd5a-a5d462c21e47")
-	)
-	(junction
 		(at 152.4 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4660,16 +4636,16 @@
 		(uuid "e0f8544a-ab4e-401a-8afd-761e9573f0b3")
 	)
 	(junction
+		(at 182.88 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e0ff9e5a-85d4-42eb-9daf-8163aa33e1df")
+	)
+	(junction
 		(at 182.88 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e6329a6f-017f-48da-a0ae-4890c8bedda0")
-	)
-	(junction
-		(at 194.31 133.35)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e6e021dc-e0ad-4810-87ab-dc36cc7b7541")
 	)
 	(junction
 		(at 243.84 71.12)
@@ -5347,16 +5323,6 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 133.35) (xy 217.17 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e62ec0f-16d8-4825-850d-ff8eeced02c0")
-	)
-	(wire
-		(pts
 			(xy 102.87 196.85) (xy 86.36 196.85)
 		)
 		(stroke
@@ -5544,16 +5510,6 @@
 			(type default)
 		)
 		(uuid "6478b22d-8e7d-447d-9a99-827158333b8a")
-	)
-	(wire
-		(pts
-			(xy 182.88 144.78) (xy 217.17 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "647ea661-021d-4ea0-8117-0dfd58a36ac0")
 	)
 	(wire
 		(pts
@@ -5997,16 +5953,6 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 134.62) (xy 205.74 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93258337-87da-45a5-84b5-1987c41b38ea")
-	)
-	(wire
-		(pts
 			(xy 278.13 158.75) (xy 278.13 157.48)
 		)
 		(stroke
@@ -6227,16 +6173,6 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 142.24) (xy 205.74 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a69bd583-74c7-4729-9298-4182b3c1c803")
-	)
-	(wire
-		(pts
 			(xy 182.88 30.48) (xy 182.88 40.64)
 		)
 		(stroke
@@ -6254,16 +6190,6 @@
 			(type default)
 		)
 		(uuid "aa22eb77-38fa-41d8-9d8b-2b108c58eaca")
-	)
-	(wire
-		(pts
-			(xy 217.17 142.24) (xy 217.17 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad93bfe9-9ba1-4dc3-bc56-b1dde86a21ea")
 	)
 	(wire
 		(pts
@@ -6367,6 +6293,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 144.78) (xy 187.96 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b73afc34-d7eb-409f-9cb2-ecc3c0dc705f")
+	)
+	(wire
+		(pts
 			(xy 261.62 189.23) (xy 245.11 189.23)
 		)
 		(stroke
@@ -6434,6 +6370,16 @@
 			(type default)
 		)
 		(uuid "c193e5bf-21d2-4aff-b601-afb2aab55ac6")
+	)
+	(wire
+		(pts
+			(xy 187.96 144.78) (xy 194.31 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2096c7a-fb98-49ec-bfb3-3c44c8b3d058")
 	)
 	(wire
 		(pts
@@ -6644,16 +6590,6 @@
 			(type default)
 		)
 		(uuid "d5dcca55-2695-4c2c-a33c-6aabd4b69f8a")
-	)
-	(wire
-		(pts
-			(xy 194.31 133.35) (xy 205.74 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d63808a5-0ae7-40a8-b61c-fd4a8fbb2302")
 	)
 	(wire
 		(pts
@@ -6954,16 +6890,6 @@
 			(type default)
 		)
 		(uuid "ef7cd6cb-6e62-4ef2-bdf3-3f534a787f98")
-	)
-	(wire
-		(pts
-			(xy 217.17 134.62) (xy 217.17 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1216e20-e810-4950-b991-fe6f57d6405a")
 	)
 	(wire
 		(pts
@@ -9137,166 +9063,6 @@
 			(project "Mutsu"
 				(path "/d1c89bc1-d464-4b6e-a594-a3d76d9257fd"
 					(reference "C13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 205.74 138.43 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005eef89b3")
-		(property "Reference" "C14"
-			(at 208.661 137.2616 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 208.661 139.573 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 206.7052 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 205.74 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 205.74 138.43 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "26694f66-7d6a-4ae9-aded-6d762543ab88")
-		)
-		(pin "2"
-			(uuid "a6544015-132b-46d8-9cfb-a6c7a4f3daa2")
-		)
-		(instances
-			(project "Mutsu"
-				(path "/d1c89bc1-d464-4b6e-a594-a3d76d9257fd"
-					(reference "C14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 217.17 138.43 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00005eef89bd")
-		(property "Reference" "C15"
-			(at 220.091 137.2616 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 220.091 139.573 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 218.1352 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 217.17 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 217.17 138.43 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1b6f39a1-f200-4ba1-892a-543a1e067072")
-		)
-		(pin "2"
-			(uuid "572ea047-45cb-4ef4-ad5d-7c9d0852d151")
-		)
-		(instances
-			(project "Mutsu"
-				(path "/d1c89bc1-d464-4b6e-a594-a3d76d9257fd"
-					(reference "C15")
 					(unit 1)
 				)
 			)
